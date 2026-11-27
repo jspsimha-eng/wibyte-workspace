@@ -196,5 +196,5 @@ print('Total you have to pay (INR)',
       round(grand_tot - discount + tax, 2))
 
 print()
-print('Thanks')
+print('Thanks for shopping at Jays Bakery')
 print('Bye')
